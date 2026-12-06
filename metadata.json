@@ -1,0 +1,6 @@
+{
+  "name": "Anoin’s Reading space",
+  "description": "A cozy, handcrafted pixel-art personal reading sanctuary inspired by indie RPG games and Japanese wooden libraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

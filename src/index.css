@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-pixel: "Silkscreen", monospace;
+
+  --color-cream-50: #FDF8EE;
+  --color-cream-100: #F6EFE0;
+  --color-cream-200: #EBE0C9;
+  --color-cream-300: #DCCBA8;
+
+  --color-chocolate-950: #1C110A;
+  --color-chocolate-900: #2A1A12;
+  --color-chocolate-800: #3E271C;
+  --color-chocolate-700: #593A2B;
+  --color-chocolate-600: #754E3B;
+
+  --color-forest-900: #1A3324;
+  --color-forest-800: #23422E;
+  --color-forest-700: #2D5A3C;
+  --color-forest-600: #3D734F;
+
+  --color-burgundy-800: #5E2129;
+  --color-burgundy-700: #7A2E38;
+  --color-burgundy-600: #963E4A;
+
+  --color-lantern-500: #D98A2B;
+  --color-lantern-400: #E8A44A;
+  --color-lantern-300: #F4C47C;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100vw;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-cream-100);
+    color: var(--color-chocolate-900);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Handcrafted Wooden & Pixel Art Surfaces */
+.wood-grain-sidebar {
+  background-color: #2A1A12;
+  background-image: 
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 10px
+    ),
+    linear-gradient(180deg, #2A1A12 0%, #22140D 100%);
+}
+
+.wood-beam-header {
+  background-color: #3E271C;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.08) 0px,
+      rgba(0, 0, 0, 0.08) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+}
+
+.parchment-texture {
+  background-color: #F6EFE0;
+  background-image: radial-gradient(#DCCBA8 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+.pixel-frame {
+  border: 2px solid #3E271C;
+  box-shadow: 3px 3px 0px #2A1A12;
+}
+
+.pixel-frame-gold {
+  border: 2px solid #593A2B;
+  box-shadow: 3px 3px 0px #3E271C, inset 0 0 24px rgba(232, 164, 74, 0.14);
+}
+
+.pixel-button {
+  border: 2px solid #2A1A12;
+  box-shadow: 2px 2px 0px #2A1A12;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), opacity 120ms ease;
+}
+
+.pixel-button:hover {
+  transform: translate(-1px, -1px);
+}
+
+.pixel-button:active {
+  transform: translate(1px, 1px);
+}
+
+.pixel-art-crisp {
+  image-rendering: pixelated;
+}
+
+.golden-lantern-glow {
+  background: radial-gradient(
+    circle at 75% 20%,
+    rgba(244, 196, 124, 0.28) 0%,
+    rgba(217, 138, 43, 0.08) 45%,
+    transparent 75%
+  );
+}
+
+/* Vintage Reading Journal Notebook Paper & Page-Turn Effects */
+.vintage-leather-cover {
+  background-color: #2A1A12;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(122, 46, 56, 0.28), transparent 65%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+  border: 4px solid #1C110A;
+  box-shadow: 6px 6px 0px #1C110A;
+}
+
+.vintage-notebook-page {
+  background-color: #FAF3E3;
+  background-image:
+    radial-gradient(rgba(217, 138, 43, 0.07) 1px, transparent 0),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 27px,
+      rgba(117, 78, 59, 0.18) 27px,
+      rgba(117, 78, 59, 0.18) 28px
+    );
+  background-size: 20px 20px, 100% 28px;
+  box-shadow:
+    inset 0 0 28px rgba(117, 78, 59, 0.12),
+    2px 2px 0px #3E271C;
+}
+
+.notebook-spine-crease {
+  background: linear-gradient(
+    90deg,
+    rgba(42, 26, 18, 0.04) 0%,
+    rgba(42, 26, 18, 0.24) 45%,
+    rgba(28, 17, 10, 0.45) 50%,
+    rgba(42, 26, 18, 0.22) 55%,
+    rgba(42, 26, 18, 0.03) 100%
+  );
+}
+
+@keyframes notebookPageTurnNext {
+  0% {
+    opacity: 0.45;
+    transform: perspective(1200px) rotateY(-6deg) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1200px) rotateY(0deg) scale(1);
+  }
+}
+
+@keyframes notebookPageTurnPrev {
+  0% {
+    opacity: 0.45;
+    transform: perspective(1200px) rotateY(6deg) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1200px) rotateY(0deg) scale(1);
+  }
+}
+
+.animate-page-turn-next {
+  animation: notebookPageTurnNext 190ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: left center;
+}
+
+.animate-page-turn-prev {
+  animation: notebookPageTurnPrev 190ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: right center;
+}
+

@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "Anoin’s Reading space",
+  "short_name": "Anoin’s Space",
+  "description": "A cozy, handcrafted pixel-art personal reading sanctuary inspired by indie RPG games and Japanese wooden libraries.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6EFE0",
+  "theme_color": "#2A1A12",
+  "categories": ["books", "lifestyle", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
